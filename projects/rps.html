@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../apps/rps/styles.css">
+</head>
+<body>
+  
+  <nav>
+    <div class="logo">My Projects</div>
+    <div>
+      <a href="../index.html">Home</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="rps.html">Rock-Paper-Scissors</a>
+      <a href="password.html">Password Generator</a>
+    </div>
+  </nav>
+
+  <h2 style="text-align:center;">Rock Paper Scissors Game</h2>
+
+  <!-- Your original RPS HTML goes here -->
+   
+    <div id="myWrapper">
+      <div id="btnContainer">
+          <button  class="myButtons" >rock 👊</button>
+          <button  class="myButtons" >paper ✋</button>
+          <button  class="myButtons" >scissors ✌</button>
+        
+      </div>
+      
+      <div id="result">
+          <p>
+              <ul>user pick : <label id= "userPick"></label><ul>
+              <ul>computer pick : <label id="compPick"></label></ul>
+      
+              <ul>winner: <label id="winner"></label></ul>
+          </p>
+      </div>
+      
+      <div id="scoreContainer">
+          
+          Attempts : <label id="attempts">0</label>
+          <ul>user score : <label id="userScore"></label></ul>
+          <ul>computer : <label id="compScore"></label></ul>
+          <ul>Draw : <label id="draw"></label></ul>
+          
+      </div>
+    </div>
+
+  <script src="../apps/rps/script.js"></script>
+
+</body>
+</html>

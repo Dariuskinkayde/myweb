@@ -1,0 +1,10 @@
+#myWrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.myBtn{
+    background-color: hsl(46, 81%, 43%);
+    
+}

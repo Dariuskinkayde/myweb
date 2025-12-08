@@ -1,0 +1,25 @@
+body{
+    background-image: url("/assets/images/image11.jpg");
+
+}
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 0.2); /* White with 20% opacity */
+    backdrop-filter: blur(10px); /* Blurs the content behind the div */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Light border for definition */
+    border-radius: 10px; /* Rounded corners for a softer look */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    padding: 20px; /* Add some internal spacing */
+    /* Optional: Center the div */
+    margin: 50px auto;
+    width: 80%;
+    max-width: 600px;
+    height: fit-content;   
+}
+.weatherInfo{
+    color: aliceblue;
+}
